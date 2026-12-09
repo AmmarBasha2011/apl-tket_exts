@@ -1,20 +1,20 @@
 {
-  "name": "tket_exts",
-  "package": "tket-exts",
-  "version": "1.0.0",
-  "title": "مكتبة tket_exts — مكتبة tket_exts للغة APL للغة APL",
-  "description": "مكتبة tket_exts للغة APL. كلمات عربية للغة APL تلف حزمة tket_exts.",
-  "entry": "tket_exts_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tket-exts"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tket_exts"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tket_exts"
+ "name": "tket_exts",
+ "package": "tket-exts",
+ "version": "1.0.0",
+ "title": "مكتبة tket_exts للغة APL",
+ "description": "مكتبة tket_exts للغة APL. كلمات عربية للغة APL تلف حزمة tket_exts.",
+ "entry": "tket_exts_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tket-exts"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tket_exts"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tket_exts"
 }
